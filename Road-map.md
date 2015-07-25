@@ -1,4 +1,4 @@
-Next steps:
+#### Next steps:
 
 1. Fix bugs.
 2. Implement eye-flipping.
@@ -6,7 +6,7 @@ Next steps:
 4. Make VR-friendly scene with view point translation and implement for VR.
 5. Explore other options for backward mapping reprojection.
 
-Beyond:
+#### Beyond:
 
 1. Develop a stackgl module for generic scenes with a THREE.js wrapper.
 2. Create a test suite that allows developers compare the frames produced by their current method and the warping method.
