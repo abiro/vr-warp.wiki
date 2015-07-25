@@ -1,5 +1,3 @@
-### Bugs
-
 1. Breaks at edges.
 2. Breaks close to x = 0.
 3. Off by one at screen coord values 0, 0.5, 0.75
